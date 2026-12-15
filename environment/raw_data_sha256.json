@@ -1,0 +1,101 @@
+{
+  "generated_at_utc": "2026-12-11T18:44:31.752529+00:00",
+  "files": {
+    "DATA_MANIFEST.json": {
+      "bytes": 5144,
+      "sha256": "c2ee1f4ed16fe0c8021fec4efee4f91ef017d28f9f2ed596560e18abc888dd58"
+    },
+    "SHA256SUMS.txt": {
+      "bytes": 1313,
+      "sha256": "a15fca49e562e5ff6337dce4293baca83da8000525f17c2a9cf046160d27ca7f"
+    },
+    "full_faers/abemaciclib_all.json.gz": {
+      "bytes": 1763198,
+      "sha256": "85db2229f01810fbd9212aa343c235f05addeaa6299c75ecbb31fec4dc6071cb"
+    },
+    "full_faers/alpelisib_all.json.gz": {
+      "bytes": 805402,
+      "sha256": "bd271c3ef6de315740f4e6521edeb6fab11c84b411635b5c508507d39ab78841"
+    },
+    "full_faers/capivasertib_all.json.gz": {
+      "bytes": 267597,
+      "sha256": "709e97e7fae6805885fb94bec7af1423b2e1309a0cab2aa7d34c1b3cfc8d2a37"
+    },
+    "full_faers/elacestrant_all.json.gz": {
+      "bytes": 774408,
+      "sha256": "4ce75be0fc2c9b99ed94df4a0babd30e01c8a6ef3a00f7bd484beffa20831d0a"
+    },
+    "full_faers/endocrine_mono_breast_2015_2026.json.gz": {
+      "bytes": 4656997,
+      "sha256": "5223129351dd73b3717137c58755a60f5cf266d035f383de499eac28782f7900"
+    },
+    "full_faers/inavolisib_all.json.gz": {
+      "bytes": 67344,
+      "sha256": "94b99d4b2eef1be66ee075e006113eddd0d68f6f5a5c47339b57da319f2356fc"
+    },
+    "full_faers/palbociclib_all.json.gz": {
+      "bytes": 9429436,
+      "sha256": "036b328f4533b1f66b11c451b9298efe9df0ed43ebf8ce08895fad859dfc4b5a"
+    },
+    "full_faers/ribociclib_all.json.gz": {
+      "bytes": 4019139,
+      "sha256": "f3eb10308c89760f3df87004b3a0978113af3e32798563e5574ad9e2b68e630a"
+    },
+    "primary/openfda_abemaciclib_cases.json.gz": {
+      "bytes": 47782,
+      "sha256": "c8312353315eda1713e4e53e999c0eec61f146a680e584d4aa67e92d34d3af82"
+    },
+    "primary/openfda_alpelisib_cases.json.gz": {
+      "bytes": 53479,
+      "sha256": "9afec59cc75f468b1f031667e357306f8521f4fa25b7765a7a696799a4a7f574"
+    },
+    "primary/openfda_capivasertib_cases.json.gz": {
+      "bytes": 52728,
+      "sha256": "ec57d9117ecff388a8b506ff64587aada21d312715a02f34854186b6a32aaada"
+    },
+    "primary/openfda_elacestrant_cases.json.gz": {
+      "bytes": 52293,
+      "sha256": "a89c215e273286190cf1df7151191edec3b395b7d5b58e0034a44bd0b0de15b1"
+    },
+    "primary/openfda_hr_oral_7drugs_aggregations.json": {
+      "bytes": 31941,
+      "sha256": "452a0c0871cdeddfce9d65534444b07335fbbf1ef7d58124a3ed523fccd16f7a"
+    },
+    "primary/openfda_inavolisib_cases.json.gz": {
+      "bytes": 35936,
+      "sha256": "382e59bbe41ac3c846cf820f5ab8c189cc860d454b417f82522039ef4f5258c3"
+    },
+    "primary/openfda_palbociclib_cases.json.gz": {
+      "bytes": 58045,
+      "sha256": "73b26959f080f3cd0ada8a3c73b1d4c4878aeb869d1c34ce5294271590a0ea3e"
+    },
+    "primary/openfda_ribociclib_cases.json.gz": {
+      "bytes": 62538,
+      "sha256": "ccea0b495d4747f95e84dd40442bef42c9e6f5b2b53b4494ab20c6f6c6e35a81"
+    },
+    "validation/MANUAL_DOWNLOAD_NOTES.md": {
+      "bytes": 1177,
+      "sha256": "6acfbd4666c187dd2238c10d5a944d058fd3eb2c7c9da304c7e3ebb51fe274b5"
+    },
+    "validation/ctgov_hr_oral_7drugs_results_trials.csv": {
+      "bytes": 23684,
+      "sha256": "64387a97e27e43dfafa1afbe72bad5857ca08f57ce7ebdd0f637599a3423272d"
+    },
+    "validation/ctgov_pivotal_hr_oral_rcts.json": {
+      "bytes": 3246785,
+      "sha256": "c7884486bb1a683da0c151f4ff2f7e27112c9e7276069b142d35ab94e00fd941"
+    },
+    "validation/drugsfda_modern_breast_approvals.json": {
+      "bytes": 54190,
+      "sha256": "12c4f792c688ded2b547e8541f1afa1e1d845cc00e82fdfeb92bbac259ce8397"
+    },
+    "validation/external_pv_portals_verified.json": {
+      "bytes": 694,
+      "sha256": "61659165548606aaa22522fbe123be5d93324b11f454e5c321d8d1dff52fd961"
+    },
+    "validation/fda_uspi_hr_oral_labels.json": {
+      "bytes": 361281,
+      "sha256": "749519972d3bfc2bb681353fd66c96b9d49913829050d4e6f504d5725967704a"
+    }
+  }
+}
